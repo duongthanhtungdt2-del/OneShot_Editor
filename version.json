@@ -1,0 +1,9 @@
+{
+ "app": "OneShotEditor",
+ "version": "1.1.4",
+ "notes": "Cập nhật kiểu mới giống AutoVid: app tự thấy bản mới, nút 🔄 Cập nhật sáng lên, bấm là tự tải và cài (có kiểm tra chữ ký). Eo thon mặc định 0.",
+ "zip": "update.zip",
+ "sha256": "b20aab58dabffef03c4587963f14bb7541930bef6e55ad13fc82b9221c5f50f0",
+ "sig": "2Z-W7bApXdLmULw0tBV7yJ6zWfxtDQSQc-q_N7erPv8o7xnvpGBYiTKLzZF9Zm8f4GH5Ug41Qs2y_btZDNyWDA",
+ "python": "3.12"
+}
