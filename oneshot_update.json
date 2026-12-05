@@ -1,0 +1,7 @@
+{
+  "app": "OneShotEditor",
+  "version": "1.1.1",
+  "notes": "Bấm TẠO VIDEO là app làm luôn từ đầu đến cuối (nghe lời thoại, cắt lỗi, chèn cảnh theo lời thoại, dựng) cho từng video, không còn bước xem lại trước khi xuất. Thanh tiến trình hiện từng bước theo video, có nút Dừng. Tổng kết cuối có nút mở thư mục kết quả.",
+  "pip": false,
+  "exe": true
+}
