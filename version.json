@@ -1,10 +1,10 @@
 {
  "app": "OneShotEditor",
- "version": "1.2.5",
+ "version": "1.2.7",
  "notes": "",
  "zip": "update.zip",
- "sha256": "b60e0a1387e71e3ed5988c5c283e6a2679cd1875a03c4e479a833cfe8d898ee6",
- "sig": "CpzvVEHaTmUU4y-y5mNFE4uInEMh0DUHF9Kqd_lSXT-rsuCVvKL4aQJM7b7c6WFcxjJO2fZXOgmIbnp4Znz3BA",
+ "sha256": "34ac03f8379fc9c39aa314582c28c2f06685cd3da5f0fbf8e6b1844a7e2a844f",
+ "sig": "FK7RPyWxW2ks-U7xC-JJwE7lHvnfZysYI4RcN-_oLXBp5NUjCGOdx9CCvcRu9OwXgHKZrAJFCUHpy1p_TolBCg",
  "min_exe": "1.2.0",
  "python": "3.12"
 }
