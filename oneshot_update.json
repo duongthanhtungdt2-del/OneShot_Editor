@@ -1,7 +1,7 @@
 {
   "app": "OneShotEditor",
-  "version": "1.1.1",
-  "notes": "Bấm TẠO VIDEO là app làm luôn từ đầu đến cuối (nghe lời thoại, cắt lỗi, chèn cảnh theo lời thoại, dựng) cho từng video, không còn bước xem lại trước khi xuất. Thanh tiến trình hiện từng bước theo video, có nút Dừng. Tổng kết cuối có nút mở thư mục kết quả.",
+  "version": "1.1.3",
+  "notes": "Eo thon mặc định 0 (cùng với thon mặt, trang điểm, chân dài). Sửa lỗi app không đọc được tên kho GitHub khi file update_source.json bị gõ sai, để tự kiểm tra cập nhật hoạt động.",
   "pip": false,
   "exe": true
 }
