@@ -1,10 +1,10 @@
 {
  "app": "OneShotEditor",
- "version": "1.2.12",
- "notes": "Thêm tab 📁 Dự án: tạo/mở/đổi tên/nhân bản/xóa dự án, tự lưu mọi cài đặt và video, mở lại dự án đang làm, đánh dấu video đã xuất, video bị mất tô đỏ + Tìm lại file.",
+ "version": "1.2.13",
+ "notes": "Tạo hàng loạt: 1 nút làm hết các dự án đã chọn, lỗi thì bỏ qua làm tiếp, dừng rồi chạy tiếp được. Tự cắt câu nói lại/nói sai tốt hơn. Sửa lỗi agent báo lỗi khi bật lên.",
  "zip": "update.zip",
- "sha256": "633da61bca9100545e082622dc24abbbd3adcacc76e1fa66bda26dbb726e144e",
- "sig": "aJ7ac_BAmxWxlYacadiA3oW_aZYpIbz4Yw8i6ljAlctlqycK3CzSVibLD48yj3tZczy9HRS08OdNIsumibNmDg",
+ "sha256": "93a3285ef214cf779c754acee77779ca0e31ee9dac1c6f36ec3f9863f3f31f5f",
+ "sig": "GK_l30062oDtHMtieIugc2p7lqh1e9uA5zk8Nd9w6DBE85i7bdSSMQ6FVD2btkVkILREvKNUs5Ijg8YBP1LsCQ",
  "min_exe": "1.2.0",
  "python": "3.12"
 }
