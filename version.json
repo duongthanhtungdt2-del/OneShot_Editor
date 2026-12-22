@@ -1,10 +1,10 @@
 {
  "app": "OneShotEditor",
- "version": "1.2.14",
- "notes": "Sửa lỗi agent không đăng được video từ 50 MB trở lên khi dùng GPM Login.",
+ "version": "1.2.16",
+ "notes": "Chỉ làm video mới: bỏ qua video thô đã xuất ở mọi dự án (tick Làm lại để làm lại). Agent không đăng trùng, có nút Cho đăng lại. Sửa đăng Facebook qua web. Tự cắt câu nói lại/nói sai chính xác hơn (dùng mô hình large-v3-turbo nếu máy đã tải sẵn).",
  "zip": "update.zip",
- "sha256": "b53ab138145e3bba015ffe97a50f4a2adda27d46d6ba15f72aaa0e53ea7cb094",
- "sig": "3PYK6qiyTLgYuv80r6jUdXDEVZijfA3-GKCAYVIOAuTJkiPcPEfRacUfrdt_v2It_w_inZfgecKFWb8CGI2fBg",
+ "sha256": "930a083843d52c1d71ab302baaa3d0a0e324a383f8aa825e1f9982f745755f23",
+ "sig": "A8hvK5Slufxe8zMzwv9MSEdmvneAzYweq2laBsg5SalWCOECB4SFX5Z6mFagMlogrmppmfwXTB_FDMBH9oO2AA",
  "min_exe": "1.2.0",
  "python": "3.12"
 }
