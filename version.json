@@ -1,10 +1,10 @@
 {
  "app": "OneShotEditor",
- "version": "1.2.16",
- "notes": "Chỉ làm video mới: bỏ qua video thô đã xuất ở mọi dự án (tick Làm lại để làm lại). Agent không đăng trùng, có nút Cho đăng lại. Sửa đăng Facebook qua web. Tự cắt câu nói lại/nói sai chính xác hơn (dùng mô hình large-v3-turbo nếu máy đã tải sẵn).",
+ "version": "1.2.17",
+ "notes": "Gồm toàn bộ 1.2.16. Tự cắt thêm đoạn nói nhỏ tiếng, lí nhí; điểm cắt không làm cụt chữ; rút khoảng lặng dài còn 0,2 giây.",
  "zip": "update.zip",
- "sha256": "930a083843d52c1d71ab302baaa3d0a0e324a383f8aa825e1f9982f745755f23",
- "sig": "A8hvK5Slufxe8zMzwv9MSEdmvneAzYweq2laBsg5SalWCOECB4SFX5Z6mFagMlogrmppmfwXTB_FDMBH9oO2AA",
+ "sha256": "8fb32458f997e058028622c6397f791ce0a93e40f9ecf9b89ab6b9d26f4869e7",
+ "sig": "nLwEEFaz6V8McPFignBS8Q7Bp7s3r5Eq2PRmU0e8gZF7XB4CpnkzC10jSI_bh6E0L2U7rvgcDx7cXiaUV-EQBQ",
  "min_exe": "1.2.0",
  "python": "3.12"
 }
