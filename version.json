@@ -1,10 +1,10 @@
 {
  "app": "OneShotEditor",
- "version": "1.2.17",
- "notes": "Gồm toàn bộ 1.2.16. Tự cắt thêm đoạn nói nhỏ tiếng, lí nhí; điểm cắt không làm cụt chữ; rút khoảng lặng dài còn 0,2 giây.",
+ "version": "1.2.18",
+ "notes": "Gồm toàn bộ 1.2.17. Facebook Reels: chọn đăng lên Trang hoặc Trang cá nhân (trang cá nhân đăng qua web, đúng tài khoản đã đăng nhập). Ghi kết quả đăng nhập Facebook vào nhật ký.",
  "zip": "update.zip",
- "sha256": "8fb32458f997e058028622c6397f791ce0a93e40f9ecf9b89ab6b9d26f4869e7",
- "sig": "nLwEEFaz6V8McPFignBS8Q7Bp7s3r5Eq2PRmU0e8gZF7XB4CpnkzC10jSI_bh6E0L2U7rvgcDx7cXiaUV-EQBQ",
+ "sha256": "65ab674df26f473c777fff2edca083db092ea443e7284647a6c74bb01e69741e",
+ "sig": "H-0IwmeIRpLWm4ps-YSL86ksp0b4236Yo8MiPxflBZFfdeJAK54-pyI4E3ChFUCMHQTKoeTMfpQS__DAmTS5BA",
  "min_exe": "1.2.0",
  "python": "3.12"
 }
