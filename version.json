@@ -1,10 +1,10 @@
 {
  "app": "OneShotEditor",
- "version": "1.2.13",
- "notes": "Tạo hàng loạt: 1 nút làm hết các dự án đã chọn, lỗi thì bỏ qua làm tiếp, dừng rồi chạy tiếp được. Tự cắt câu nói lại/nói sai tốt hơn. Sửa lỗi agent báo lỗi khi bật lên.",
+ "version": "1.2.14",
+ "notes": "Sửa lỗi agent không đăng được video từ 50 MB trở lên khi dùng GPM Login.",
  "zip": "update.zip",
- "sha256": "93a3285ef214cf779c754acee77779ca0e31ee9dac1c6f36ec3f9863f3f31f5f",
- "sig": "GK_l30062oDtHMtieIugc2p7lqh1e9uA5zk8Nd9w6DBE85i7bdSSMQ6FVD2btkVkILREvKNUs5Ijg8YBP1LsCQ",
+ "sha256": "b53ab138145e3bba015ffe97a50f4a2adda27d46d6ba15f72aaa0e53ea7cb094",
+ "sig": "3PYK6qiyTLgYuv80r6jUdXDEVZijfA3-GKCAYVIOAuTJkiPcPEfRacUfrdt_v2It_w_inZfgecKFWb8CGI2fBg",
  "min_exe": "1.2.0",
  "python": "3.12"
 }
