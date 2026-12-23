@@ -1,10 +1,10 @@
 {
  "app": "OneShotEditor",
- "version": "1.2.23",
- "notes": "Gồm toàn bộ 1.2.21. Đăng Shopee Video qua điện thoại, nhiều điện thoại cho nhiều kênh, tự đăng Shopee (mặc định tắt), chọn số video Shopee mỗi ngày. Agent chạy ẩn trình duyệt, chờ GPM Login sẵn sàng, bỏ chờ kiểm tra bản quyền. Facebook: tự bấm Tiếp và gắn thẻ sản phẩm. Video trên máy tính chỉ xóa khi đăng đủ TikTok, Facebook, Shopee. Máy mới cài: agent không tự đăng cho đến khi bật.",
+ "version": "1.2.25",
+ "notes": "Gồm toàn bộ 1.2.24. Shopee qua điện thoại đăng riêng, không cần chờ TikTok: đăng đủ số bài đã chọn trong khung giờ (chọn tới 200 bài/ngày, máy mới mặc định 5), cập nhật giữ nguyên số đã đặt.",
  "zip": "update.zip",
- "sha256": "56d827586a4dd1b7db705e76f00c18b20645e56b4f37a01ec4fc57b2156e0927",
- "sig": "AB3duQ_yRpUYASYPIAwPtWM_O1H4ZAIKYxPfCDvnCPhAQH3kOKmFjAZvitaOMbxkNbv8JuUf9gRrnvUcs_7UAg",
+ "sha256": "89555992eb7089312827b8e2195f7b2c93d15df56bc41553144423741f7e65e5",
+ "sig": "dBC2uY-a9gfLLUTM88EHrhG2RajoZSNfF_hQPd-tcNFJrRYTulSKB-I_nIwJXb_22deofLoFVRYVGXg_IEe5DA",
  "min_exe": "1.2.0",
  "python": "3.12"
 }
