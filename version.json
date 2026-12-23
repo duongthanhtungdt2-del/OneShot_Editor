@@ -1,10 +1,10 @@
 {
  "app": "OneShotEditor",
- "version": "1.2.25",
- "notes": "Gồm toàn bộ 1.2.24. Shopee qua điện thoại đăng riêng, không cần chờ TikTok: đăng đủ số bài đã chọn trong khung giờ (chọn tới 200 bài/ngày, máy mới mặc định 5), cập nhật giữ nguyên số đã đặt.",
+ "version": "1.2.27",
+ "notes": "Gồm toàn bộ 1.2.26 (sửa lỗi thư mục có dấu). Facebook: tự rút gọn mô tả dưới 2.500 ký tự (rút gọn link, không được thì bỏ); ghi đúng lý do khi nút Đăng bị mờ.",
  "zip": "update.zip",
- "sha256": "89555992eb7089312827b8e2195f7b2c93d15df56bc41553144423741f7e65e5",
- "sig": "dBC2uY-a9gfLLUTM88EHrhG2RajoZSNfF_hQPd-tcNFJrRYTulSKB-I_nIwJXb_22deofLoFVRYVGXg_IEe5DA",
+ "sha256": "893174bdd5f8ae28ec90d2035f25040c5205747d4d38a6cae9fb0000c4f02a0f",
+ "sig": "JX-zLyGhHBdy4bRTbXls4m4LzwXgexei_Yr9JIxgdmPNOE8-wTirWW4OOZHojiZZuF6HzNVjK_rzX-YCWSuLAQ",
  "min_exe": "1.2.0",
  "python": "3.12"
 }
