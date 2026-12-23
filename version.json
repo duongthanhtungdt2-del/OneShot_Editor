@@ -1,10 +1,10 @@
 {
  "app": "OneShotEditor",
- "version": "1.2.18",
- "notes": "Gồm toàn bộ 1.2.17. Facebook Reels: chọn đăng lên Trang hoặc Trang cá nhân (trang cá nhân đăng qua web, đúng tài khoản đã đăng nhập). Ghi kết quả đăng nhập Facebook vào nhật ký.",
+ "version": "1.2.22",
+ "notes": "Gồm toàn bộ 1.2.21 (giữ cảnh thao tác, cảnh chèn không che thao tác, không cắt nhầm câu nhỏ tiếng, Độ nét). Thêm đăng Shopee Video qua điện thoại: chép video sang điện thoại, đăng xong tự xóa trên điện thoại. Video trên máy tính chỉ vào Thùng rác khi đã đăng đủ TikTok, Facebook và Shopee.",
  "zip": "update.zip",
- "sha256": "65ab674df26f473c777fff2edca083db092ea443e7284647a6c74bb01e69741e",
- "sig": "H-0IwmeIRpLWm4ps-YSL86ksp0b4236Yo8MiPxflBZFfdeJAK54-pyI4E3ChFUCMHQTKoeTMfpQS__DAmTS5BA",
+ "sha256": "7ee02e8a4da95b5c049953936b8906738c094c7a6c004435d51c7808bc0b860d",
+ "sig": "hqUdOSdh5Go6vlCOPtAYV3OYebRd3Q5vSOuZmU_AvWsQmz8YjiWaaJRHxfvfturxSDSGN6VonT8lxm-L09wCAQ",
  "min_exe": "1.2.0",
  "python": "3.12"
 }
