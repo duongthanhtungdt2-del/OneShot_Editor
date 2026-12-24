@@ -1,10 +1,10 @@
 {
  "app": "OneShotEditor",
- "version": "1.2.27",
- "notes": "Gồm toàn bộ 1.2.26 (sửa lỗi thư mục có dấu). Facebook: tự rút gọn mô tả dưới 2.500 ký tự (rút gọn link, không được thì bỏ); ghi đúng lý do khi nút Đăng bị mờ.",
+ "version": "1.2.28",
+ "notes": "Gồm toàn bộ 1.2.27. Shopee qua điện thoại: app tự mở Shopee trên điện thoại, không cần mở trước. Sửa lỗi video mở đầu chuyển động nhanh bị báo nhầm sai ảnh bìa làm Shopee dừng cả ngày. Nút Cập nhật tự tải lại thông tin khi GitHub chưa cập nhật kịp.",
  "zip": "update.zip",
- "sha256": "893174bdd5f8ae28ec90d2035f25040c5205747d4d38a6cae9fb0000c4f02a0f",
- "sig": "JX-zLyGhHBdy4bRTbXls4m4LzwXgexei_Yr9JIxgdmPNOE8-wTirWW4OOZHojiZZuF6HzNVjK_rzX-YCWSuLAQ",
+ "sha256": "d50e38a22e5f39704b1554666573eb17f49ee4f46a8056552488ef7ed110ed68",
+ "sig": "jc5kni82pJ4vv6Tb_mhkl0PiL6e-a1n5e_EOxptdgSLN4F-FazEXIOtArx45sadASbWllF8YCcfV16hl0lp5AQ",
  "min_exe": "1.2.0",
  "python": "3.12"
 }
