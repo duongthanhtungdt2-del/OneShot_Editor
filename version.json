@@ -1,10 +1,10 @@
 {
  "app": "OneShotEditor",
- "version": "1.2.31",
- "notes": "Gồm toàn bộ 1.2.30. Shopee qua điện thoại nhận đúng trang chủ và các màn hình ở mọi bản Shopee (sửa lỗi 'màn hình lạ' trên Note 20 Ultra), tự đóng bảng che, tự trả lời hỏi quyền ảnh/máy ảnh. Facebook: lưu được ID Trang, không bị mất sau khi lưu.",
+ "version": "1.2.33",
+ "notes": "Gồm toàn bộ 1.2.31 và 1.2.32. Shopee qua điện thoại: nút Kiểm tra máy này, thêm nhiều dòng máy; tự tìm link sản phẩm (bán chạy, hoa hồng cao, đúng mẫu) khi tick ô; tự bỏ qua và xoá video nhắc TikTok hay nền tảng khác; hashtag cố định cho Shopee. Cập nhật áp dụng cho mọi kênh, không chỉ Kênh 1.",
  "zip": "update.zip",
- "sha256": "2d16348fc345c1fa592874bbb0fe207180e06ac2b484f12d0f2f2296775a33bd",
- "sig": "kQqBkYjtoHvoVgPOnixEqAf8tJ0y4ZZAGWMffdjIFKyOUJf7OTAXBARWKlE9F-za1Yniuu7Lh12s4XD_jv5PBw",
+ "sha256": "953fff00178da8c34f9599681d383b370a3bf0a2f3e8a9b8f8681c6bc91620f1",
+ "sig": "uWwUALyfjl7ZQwSgKDGkxYwoSmmRoStEbx8NG7w5qFn5xSy4gTW-qBFE0FNYjQUHm_6lyI-CpvBlOAHhrj3uAw",
  "min_exe": "1.2.0",
  "python": "3.12"
 }
