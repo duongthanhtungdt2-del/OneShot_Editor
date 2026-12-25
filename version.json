@@ -1,10 +1,10 @@
 {
  "app": "OneShotEditor",
- "version": "1.2.30",
- "notes": "Gồm toàn bộ 1.2.28. Shopee qua điện thoại tự xử lý các lỗi vặt và đăng tiếp; Telegram báo từng bài Shopee; chống hỏng file khi máy tắt đột ngột (giữ bản dự phòng, tự khôi phục, không đăng trùng); chạy được điện thoại Note 20 Ultra.",
+ "version": "1.2.31",
+ "notes": "Gồm toàn bộ 1.2.30. Shopee qua điện thoại nhận đúng trang chủ và các màn hình ở mọi bản Shopee (sửa lỗi 'màn hình lạ' trên Note 20 Ultra), tự đóng bảng che, tự trả lời hỏi quyền ảnh/máy ảnh. Facebook: lưu được ID Trang, không bị mất sau khi lưu.",
  "zip": "update.zip",
- "sha256": "424c9bdc138e26b460d18fd2ee44daec9b5125e44e3b738e475b2b9853959813",
- "sig": "9dPyPdOdZUIDJBGisxrdi_dwyegq31qKLqBBfmFpDFesaMu8GjCKo8mdIsCajz0wZSiAkckf0nUBlpCBv_SeBw",
+ "sha256": "2d16348fc345c1fa592874bbb0fe207180e06ac2b484f12d0f2f2296775a33bd",
+ "sig": "kQqBkYjtoHvoVgPOnixEqAf8tJ0y4ZZAGWMffdjIFKyOUJf7OTAXBARWKlE9F-za1Yniuu7Lh12s4XD_jv5PBw",
  "min_exe": "1.2.0",
  "python": "3.12"
 }
