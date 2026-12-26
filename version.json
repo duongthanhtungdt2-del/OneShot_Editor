@@ -1,10 +1,10 @@
 {
  "app": "OneShotEditor",
- "version": "1.2.33",
- "notes": "Gồm toàn bộ 1.2.31 và 1.2.32. Shopee qua điện thoại: nút Kiểm tra máy này, thêm nhiều dòng máy; tự tìm link sản phẩm (bán chạy, hoa hồng cao, đúng mẫu) khi tick ô; tự bỏ qua và xoá video nhắc TikTok hay nền tảng khác; hashtag cố định cho Shopee. Cập nhật áp dụng cho mọi kênh, không chỉ Kênh 1.",
+ "version": "1.2.34",
+ "notes": "Gồm toàn bộ 1.2.33. Agent: trong lúc chờ giờ đăng tự quét lại thư mục khoảng 10 phút một lần, có video mới thì xếp lại giờ TikTok cho đều (sửa lỗi video thêm sau không được đăng).",
  "zip": "update.zip",
- "sha256": "953fff00178da8c34f9599681d383b370a3bf0a2f3e8a9b8f8681c6bc91620f1",
- "sig": "uWwUALyfjl7ZQwSgKDGkxYwoSmmRoStEbx8NG7w5qFn5xSy4gTW-qBFE0FNYjQUHm_6lyI-CpvBlOAHhrj3uAw",
+ "sha256": "c66fce4815e6f7fdc28522e8f7d4cd64f3fffd2afdf406b60f60ea70c495c4fe",
+ "sig": "_T5io9iJ78-uXXb35A5_t_kqeQd9OfLAgXK_tD34usize-zYTMafcRtQj5LOGchRXL15HU0tPR2EA6sAZH5_AQ",
  "min_exe": "1.2.0",
  "python": "3.12"
 }
