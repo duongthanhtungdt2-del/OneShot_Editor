@@ -1,10 +1,10 @@
 {
  "app": "OneShotEditor",
- "version": "1.2.36",
- "notes": "Gồm toàn bộ 1.2.35. Khung Tình trạng và bảng Xem lịch đăng hôm nay hiển thị đúng số liệu từng kênh. Ra lệnh bằng tin nhắn Telegram (xem tình trạng, lịch; dừng, đăng tiếp; đổi số video, giờ đăng): mặc định tắt, mỗi máy cần bot riêng rồi tích ô trong hộp 🔔 Thông báo Telegram.",
+ "version": "1.2.37",
+ "notes": "Gồm toàn bộ 1.2.36. Bảng Xem lịch đăng hôm nay mới, dễ xem hơn, đúng số liệu từng kênh. Lệnh Telegram 'lịch hôm nay' hiện đủ TikTok, Facebook, Shopee cho từng video giống bảng trong app.",
  "zip": "update.zip",
- "sha256": "6f90acebcacde21239a7259f725c694d09c3d89a6f41bd913e818493e777e330",
- "sig": "G5ReT3hhfre-15scJcayYGr3setf7ElDlmmtQamjEofrIw8esdTjdOK_D3xxINIwpu6qfhWs5_FJ2JcFyNbsAg",
+ "sha256": "02b8b188f78cc83c95795dd3f51b884cc27a3c77fd6719be79c299ade372b1ea",
+ "sig": "FODstrYilDpIwyrI4pLaJ_1FukstpQ1iNjfRckjD2uqlcyRi_B55dRmsse-IatKSJu8ykazoT8pvOXBQ7kTjCA",
  "min_exe": "1.2.0",
  "python": "3.12"
 }
