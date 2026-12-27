@@ -1,10 +1,10 @@
 {
  "app": "OneShotEditor",
- "version": "1.2.37",
- "notes": "Gồm toàn bộ 1.2.36. Bảng Xem lịch đăng hôm nay mới, dễ xem hơn, đúng số liệu từng kênh. Lệnh Telegram 'lịch hôm nay' hiện đủ TikTok, Facebook, Shopee cho từng video giống bảng trong app.",
+ "version": "1.2.38",
+ "notes": "Gồm toàn bộ 1.2.37. Bật máy là tự mở GPM Login và hồ sơ đã chọn (máy đã tích Tự động đăng khi bật máy tính, GPM còn đăng nhập sẵn). Lệnh Telegram bật, tắt đúng kênh được gọi (bật kênh 2, tắt kênh 3) và báo trạng thái từng kênh.",
  "zip": "update.zip",
- "sha256": "02b8b188f78cc83c95795dd3f51b884cc27a3c77fd6719be79c299ade372b1ea",
- "sig": "FODstrYilDpIwyrI4pLaJ_1FukstpQ1iNjfRckjD2uqlcyRi_B55dRmsse-IatKSJu8ykazoT8pvOXBQ7kTjCA",
+ "sha256": "e22d7a3bccd9b3ada23da00aa6337a0c86f931122a3047da6172ab577b96539e",
+ "sig": "pHID3jy4F2Vfpyo-R8FLxC00TK5t2L7taQxpTr18EClaTR1s4Sio1DijXTmAr7vkJWpsKo3K9oPlRsyocr_xDg",
  "min_exe": "1.2.0",
  "python": "3.12"
 }
