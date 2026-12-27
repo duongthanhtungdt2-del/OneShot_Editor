@@ -1,10 +1,10 @@
 {
  "app": "OneShotEditor",
- "version": "1.2.39",
- "notes": "Gồm toàn bộ 1.2.38. Nút Bỏ GPM, đăng nhập thẳng. Đổi hồ sơ GPM thì agent tự áp dụng sau khoảng 1 phút. Bài lỗi đã hẹn lại hiện ở phần sắp đăng. Báo rõ khi không mở được cửa sổ đăng nhập. Đổi được tài khoản TikTok của kênh.",
+ "version": "1.2.40",
+ "notes": "Gồm toàn bộ 1.2.39. Đăng TikTok: tìm sản phẩm cả ở thẻ Trưng bày sản phẩm (tài khoản có shop riêng) và các trang sau của danh sách. Tạo video: mỗi video chính có ô tích, video chưa làm tự tích, đã xuất tự bỏ tích, chỉ làm video đang tích; ghi đã xuất ngay sau từng video nên tắt app giữa chừng không ra bản _2.",
  "zip": "update.zip",
- "sha256": "642427e8c41bfa93e122bb3e9d422286372a9b674204c1209a8fb665af4d4f28",
- "sig": "wy3hJ8I75PwWyJRaIM-6r04jw0TLWrbQ-3muQPILik15Eevc8K6X5z-g5zEnUysdBTxsF7NxfITTMdBCY3EeBg",
+ "sha256": "17002cceaf912ec791b3162127cda4a9c8be9cb0cedfcee7568da75654604096",
+ "sig": "pTIj8Ov31RlJoRnWvqlX1FkB2QPJbGbQjKMNWNUnt_Hc7Yn0lX0TYj6sb30nsUTHsVf6yNw7cmZBd_YalZCnBQ",
  "min_exe": "1.2.0",
  "python": "3.12"
 }
