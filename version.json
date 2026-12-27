@@ -1,10 +1,10 @@
 {
  "app": "OneShotEditor",
- "version": "1.2.40",
- "notes": "Gồm toàn bộ 1.2.39. Đăng TikTok: tìm sản phẩm cả ở thẻ Trưng bày sản phẩm (tài khoản có shop riêng) và các trang sau của danh sách. Tạo video: mỗi video chính có ô tích, video chưa làm tự tích, đã xuất tự bỏ tích, chỉ làm video đang tích; ghi đã xuất ngay sau từng video nên tắt app giữa chừng không ra bản _2.",
+ "version": "1.2.41",
+ "notes": "Gồm toàn bộ 1.2.40. Đăng TikTok: tự bấm Dừng khi TikTok hiện hộp \"Dừng kiểm tra bản quyền?\" che nút Đăng (trước đây bài không đăng được, báo Timeout).",
  "zip": "update.zip",
- "sha256": "17002cceaf912ec791b3162127cda4a9c8be9cb0cedfcee7568da75654604096",
- "sig": "pTIj8Ov31RlJoRnWvqlX1FkB2QPJbGbQjKMNWNUnt_Hc7Yn0lX0TYj6sb30nsUTHsVf6yNw7cmZBd_YalZCnBQ",
+ "sha256": "ed3744a4dc049c8cd9f0b1a04f4f834abe2feb6dac20816aa09861f18630e8e0",
+ "sig": "LzQPc1bOtTK-T6NTwQXDHMA2cRamr95wESrhLdIb33b0VLCfdja9OwDkMCN1VrN_nax1WSrZf5vwzQtAUgkuDg",
  "min_exe": "1.2.0",
  "python": "3.12"
 }
