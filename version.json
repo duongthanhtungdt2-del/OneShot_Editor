@@ -1,10 +1,10 @@
 {
  "app": "OneShotEditor",
- "version": "1.2.38",
- "notes": "Gồm toàn bộ 1.2.37. Bật máy là tự mở GPM Login và hồ sơ đã chọn (máy đã tích Tự động đăng khi bật máy tính, GPM còn đăng nhập sẵn). Lệnh Telegram bật, tắt đúng kênh được gọi (bật kênh 2, tắt kênh 3) và báo trạng thái từng kênh.",
+ "version": "1.2.39",
+ "notes": "Gồm toàn bộ 1.2.38. Nút Bỏ GPM, đăng nhập thẳng. Đổi hồ sơ GPM thì agent tự áp dụng sau khoảng 1 phút. Bài lỗi đã hẹn lại hiện ở phần sắp đăng. Báo rõ khi không mở được cửa sổ đăng nhập. Đổi được tài khoản TikTok của kênh.",
  "zip": "update.zip",
- "sha256": "e22d7a3bccd9b3ada23da00aa6337a0c86f931122a3047da6172ab577b96539e",
- "sig": "pHID3jy4F2Vfpyo-R8FLxC00TK5t2L7taQxpTr18EClaTR1s4Sio1DijXTmAr7vkJWpsKo3K9oPlRsyocr_xDg",
+ "sha256": "642427e8c41bfa93e122bb3e9d422286372a9b674204c1209a8fb665af4d4f28",
+ "sig": "wy3hJ8I75PwWyJRaIM-6r04jw0TLWrbQ-3muQPILik15Eevc8K6X5z-g5zEnUysdBTxsF7NxfITTMdBCY3EeBg",
  "min_exe": "1.2.0",
  "python": "3.12"
 }
