@@ -1,10 +1,10 @@
 {
  "app": "OneShotEditor",
- "version": "1.2.42",
- "notes": "Gồm toàn bộ 1.2.41. Thêm tab ⬇ Tải TikTok: tải video hàng loạt theo kênh, theo ngày đăng (lần đầu dùng tự tải thêm khoảng 23 MB; bài dạng ảnh và kênh riêng tư không tải được). Sửa lỗi cụt tiếng ở cuối video có nhiều chỗ cắt. App vẫn có thể sót câu nói lại.",
+ "version": "1.2.43",
+ "notes": "Gồm toàn bộ 1.2.42. Tải TikTok: không còn lưu nhầm mp3, tải được video gắn giỏ hàng (phần mềm gửi link video sang trang ngoài tikwm.com, bỏ tích ô nếu không muốn dùng), tự bỏ qua bài ảnh.",
  "zip": "update.zip",
- "sha256": "039f5e6e5b02946622b27c87960a986969bed5dc147dd3ba1f35f03d4a402525",
- "sig": "WSs9WdtWUF0a0iuav1YXXNK-WXOuJpqaQTXUY1plDV3Z2SE-7c0T-1ZYkANFIeGM5ontnNVHkJCLwfp45pcOBA",
+ "sha256": "118dc5c2cc2312287186db4c15b8104b696ad1568ff9a2a49cb8e74e08bc3fa5",
+ "sig": "gYlmgnQWh1YCZOTZb7I02PEEqvTZnfzHfzPBt-TL0MFFgnIUCltoJozPsioC8DWSjqt6R6X1nLCVY6tmBAhSBQ",
  "min_exe": "1.2.0",
  "python": "3.12"
 }
