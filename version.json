@@ -1,10 +1,10 @@
 {
  "app": "OneShotEditor",
- "version": "1.2.41",
- "notes": "Gồm toàn bộ 1.2.40. Đăng TikTok: tự bấm Dừng khi TikTok hiện hộp \"Dừng kiểm tra bản quyền?\" che nút Đăng (trước đây bài không đăng được, báo Timeout).",
+ "version": "1.2.42",
+ "notes": "Gồm toàn bộ 1.2.41. Thêm tab ⬇ Tải TikTok: tải video hàng loạt theo kênh, theo ngày đăng (lần đầu dùng tự tải thêm khoảng 23 MB; bài dạng ảnh và kênh riêng tư không tải được). Sửa lỗi cụt tiếng ở cuối video có nhiều chỗ cắt. App vẫn có thể sót câu nói lại.",
  "zip": "update.zip",
- "sha256": "ed3744a4dc049c8cd9f0b1a04f4f834abe2feb6dac20816aa09861f18630e8e0",
- "sig": "LzQPc1bOtTK-T6NTwQXDHMA2cRamr95wESrhLdIb33b0VLCfdja9OwDkMCN1VrN_nax1WSrZf5vwzQtAUgkuDg",
+ "sha256": "039f5e6e5b02946622b27c87960a986969bed5dc147dd3ba1f35f03d4a402525",
+ "sig": "WSs9WdtWUF0a0iuav1YXXNK-WXOuJpqaQTXUY1plDV3Z2SE-7c0T-1ZYkANFIeGM5ontnNVHkJCLwfp45pcOBA",
  "min_exe": "1.2.0",
  "python": "3.12"
 }
