@@ -1,10 +1,10 @@
 {
  "app": "OneShotEditor",
- "version": "1.2.43",
- "notes": "Gồm toàn bộ 1.2.42. Tải TikTok: không còn lưu nhầm mp3, tải được video gắn giỏ hàng (phần mềm gửi link video sang trang ngoài tikwm.com, bỏ tích ô nếu không muốn dùng), tự bỏ qua bài ảnh.",
+ "version": "1.2.44",
+ "notes": "Gồm toàn bộ 1.2.43. Đăng video: thêm ô \"Kênh này không đăng TikTok\" cho kênh chỉ đăng Shopee, Facebook (mặc định tắt). Video tải về có thể để thẳng trong thư mục kênh, mỗi video một sản phẩm riêng. Tải TikTok: tải nhiều video cùng lúc; TikTok chặn thì tự chuyển sang tikwm.com và tự thử lại; video nằm thẳng trong thư mục đã chọn; cho lưu vào thư mục của kênh sau khi xác nhận.",
  "zip": "update.zip",
- "sha256": "118dc5c2cc2312287186db4c15b8104b696ad1568ff9a2a49cb8e74e08bc3fa5",
- "sig": "gYlmgnQWh1YCZOTZb7I02PEEqvTZnfzHfzPBt-TL0MFFgnIUCltoJozPsioC8DWSjqt6R6X1nLCVY6tmBAhSBQ",
+ "sha256": "4ade8a900336c3854bff2349a95322c9ea7928bf68d26f79b748f142d88b2065",
+ "sig": "aq_m4p21zdoTAZUUugGMLf7KK0V-liTDjmND03rhdhqr0A2CK3xgpL4KlgTA85qsiOUJvTGEezsVUgr6p2iCBw",
  "min_exe": "1.2.0",
  "python": "3.12"
 }
