@@ -1,10 +1,10 @@
 {
  "app": "OneShotEditor",
- "version": "1.2.44",
- "notes": "Gồm toàn bộ 1.2.43. Đăng video: thêm ô \"Kênh này không đăng TikTok\" cho kênh chỉ đăng Shopee, Facebook (mặc định tắt). Video tải về có thể để thẳng trong thư mục kênh, mỗi video một sản phẩm riêng. Tải TikTok: tải nhiều video cùng lúc; TikTok chặn thì tự chuyển sang tikwm.com và tự thử lại; video nằm thẳng trong thư mục đã chọn; cho lưu vào thư mục của kênh sau khi xác nhận.",
+ "version": "1.2.45",
+ "notes": "Gồm toàn bộ 1.2.44. Shopee điện thoại: thẻ 📱 có mục Video Shopee bị lỗi, ghi lý do và nút Đăng lại cho từng video; video có thể đã lên thì hỏi lại trước để khỏi đăng trùng. Sửa lỗi một video cũ chưa rõ kết quả làm cả kênh dừng đăng. Nhận ra bài đã lên kể cả khi có bản nháp; bài nằm trong Bản nháp được báo riêng là chưa lên; tải chậm thì chờ thêm tối đa 5 phút; bài chưa rõ không bao giờ tự đăng lại. Áp dụng mọi kênh.",
  "zip": "update.zip",
- "sha256": "4ade8a900336c3854bff2349a95322c9ea7928bf68d26f79b748f142d88b2065",
- "sig": "aq_m4p21zdoTAZUUugGMLf7KK0V-liTDjmND03rhdhqr0A2CK3xgpL4KlgTA85qsiOUJvTGEezsVUgr6p2iCBw",
+ "sha256": "336e665079227c896ba32805f295758ea9edadf287ceaae14c2f862be7084533",
+ "sig": "_AfdNBqF-__2Y3GLLiVCWbrrCCq2SLFkvrxNmpCLTb9WO5J0vu3LwUiYy2pAEMX5hYmMJhV9_fPkWHcdr6eUDw",
  "min_exe": "1.2.0",
  "python": "3.12"
 }
